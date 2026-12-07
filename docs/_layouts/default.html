@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header>
+  <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav>
+    <a href="https://senderops.github.io/">senderops</a>
+    <a href="{{ site.repo }}">GitHub</a>
+  </nav>
+</header>
+<main>
+{% if page.title and page.url != "/" %}<h1>{{ page.title }}</h1>{% endif %}
+{% if page.updated %}<p class="meta">Last checked {{ page.updated | date: "%-d %B %Y" }}</p>{% endif %}
+{{ content }}
+</main>
+<footer>
+  <p>Maintained by {{ site.author }}. Deals change fast, so always confirm the price on the vendor's site before you buy. Nothing here is sponsored or affiliate.</p>
+  <p>Found an expired or missing deal? <a href="{{ site.repo }}/issues">Open an issue</a>.</p>
+</footer>
+</body>
+</html>
