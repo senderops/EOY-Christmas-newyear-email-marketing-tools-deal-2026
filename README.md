@@ -2,7 +2,7 @@
 
 Year-end deals on email marketing, cold email, deliverability, sales and outbound tools, all in one place.
 
-**Every deal here was checked on the vendor's own website** (pricing page, header bar, banner or popup, or official terms page). No coupon-site codes, and nothing carried over from last year's sales. If a vendor doesn't show it, it isn't here.
+**Every deal here was checked on the vendor's own website**: I loaded each pricing page in a real browser and confirmed the banner, header bar or popup is actually visible, or read the vendor's official, dated terms page. No coupon-site codes, and nothing carried over from last year's sales. If a vendor doesn't show it, it isn't here.
 
 **Last checked: 7 December 2026.** Most vendors haven't announced Christmas deals yet, so expect more to be added over the next few weeks.
 
@@ -21,7 +21,6 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 - [Email marketing and newsletters](#email-marketing-and-newsletters)
 - [Email verification](#email-verification)
 - [Sales data and prospecting](#sales-data-and-prospecting)
-- [LinkedIn outreach](#linkedin-outreach)
 - [Calling](#calling)
 - [Checked, no deal right now](#checked-no-deal-right-now)
 - [Add a deal](#add-a-deal)
@@ -52,7 +51,6 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | 🔥 | [Constant Contact](https://community.constantcontact.com/getting-started-with-your-partnership/post/exclusive-community-early-access-help-your-prospects-grow-with-50-off-4NM8vzI1SXKO2W6) | Email marketing for small businesses | **50% OFF the first 3 months** with code **THREE50PTNR** (published on Constant Contact's partner community) | Dec 19, 2026 |
 | 🔥 | [Mailzzy](https://mailzzy.com/emails-savings-sale/) | Email marketing | **70% OFF the first year** on annual plans, or **60% OFF the first 3 months** on monthly, applied automatically | Dec 14, 2026 |
 | 🔥 | [MailBluster](https://mailbluster.com/offer) | Email marketing using your own SMTP or Amazon SES | **Up to 90% OFF**: Pro $60 → $6/year and Executive $120 → $12/year with **MBBFCM26**; Managed 30% off with **BFCMSMTP26**. For Starter and Legacy users | No end date shown |
-| 🔥 | [beehiiv](https://www.beehiiv.com/black-friday) | Newsletter platform | **20% OFF annual plans** with code **BFCM2026** (first year, not Enterprise) | No end date shown |
 
 ## Email verification
 
@@ -65,12 +63,6 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
 | 🎄 | [Kendo](https://kendo.ai/) | AI sales platform and B2B data | **Holiday special: free done-for-you setup** for 10+ seats ($2,000 off) | No end date shown |
-
-## LinkedIn outreach
-
-| | Tool | What it is | Deal | Ends |
-|--|------|------------|------|------|
-| 🔥 | [SalesRobot](https://www.salesrobot.co/pricing) | LinkedIn and email outreach automation | **30% OFF all plans** with code **BLACKFRIDAY30** | No end date shown |
 
 ## Calling
 
@@ -89,11 +81,11 @@ These had no year-end or holiday deal on their own site when I checked on 7 Dece
 - **Warmup and deliverability:** TrulyInbox, Warmup Inbox, lemwarm, GlockApps, EasyDMARC, dmarcian, Folderly, Allegrow, Mailivery
 - **Email infrastructure:** Mailforge, Infraforge, Maildoso, Zapmail, Premium Inboxes, Inboxkit
 - **Email verification:** ZeroBounce, MillionVerifier, Bouncer, DeBounce, Emailable, Reoon, Clearout
-- **Email marketing:** Mailchimp, Brevo, Kit, ActiveCampaign, GetResponse, Moosend, Omnisend, Sender, EmailOctopus, AWeber, Benchmark Email, SendPulse, Drip, Systeme.io, Encharge, Loops, Bento, Plunk, Acumbamail, Mailmodo, Stripo, Beefree, Unlayer
+- **Email marketing:** Mailchimp, Brevo, Kit, ActiveCampaign, GetResponse, Moosend, Omnisend, beehiiv, Sender, EmailOctopus, AWeber, Benchmark Email, SendPulse, Drip, Systeme.io, Encharge, Loops, Bento, Plunk, Acumbamail, Mailmodo, Stripo, Beefree, Unlayer
 - **Sending APIs:** Mailjet, Postmark, SendGrid, Mailgun, Resend, SMTP2GO, Elastic Email, MailerSend, Mailtrap, Mailazy
 - **Inbox and signatures:** WiseStamp, Newoldstamp, MySignature, Superhuman, Spark, SaneBox, Shortwave, Mailbutler, Mailtrack, Leave Me Alone
 - **Sales data:** Lusha, Kaspr, Seamless.AI, Findymail, Prospeo, Clay, Wiza, ContactOut, Dropcontact, UpLead, Skrapp
-- **LinkedIn outreach:** HeyReach, Expandi, Waalaxy, Dripify, La Growth Machine, Aimfox, PhantomBuster
+- **LinkedIn outreach:** SalesRobot, HeyReach, Expandi, Waalaxy, Dripify, La Growth Machine, Aimfox, PhantomBuster
 - **CRM:** Close, Pipedrive, HubSpot, folk, Attio, Copper
 - **Calling and meetings:** JustCall, Orum, Calendly, SavvyCal, Vidyard, tl;dv, Fathom, Dialpad
 
