@@ -44,7 +44,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
-| 🔥 | [Warmy](https://www.warmy.io/pricing) | Email warmup and deliverability | **Up to 50% OFF annual plans**, Cyber Monday deal extended | Countdown showed ~4 days left on 7 Dec |
+| 🔥 | [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) | Email warmup and deliverability | **Up to 50% OFF annual plans**, Cyber Monday deal extended | Around Dec 11 (countdown on the page) |
 | 🎁 | [MailReach](https://www.mailreach.co/pricing) | Email warmup and spam testing | **20% OFF the first 30 days** of warming up your first mailbox | No end date shown |
 
 ## Email marketing and newsletters
@@ -109,6 +109,6 @@ Deals have to be visible on the vendor's own website to be listed. Expired deals
 
 ---
 
-Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored. The Saleshandy link is an affiliate link; every other link is a plain link to the vendor.
+Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored. The Saleshandy and Warmy links are affiliate links; every other link is a plain link to the vendor.
 
 Maintained by [senderops](https://github.com/senderops). Also see [awesome-cold-email-deliverability](https://github.com/senderops/awesome-cold-email-deliverability).
