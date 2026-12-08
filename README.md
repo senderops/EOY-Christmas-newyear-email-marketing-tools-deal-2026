@@ -77,7 +77,7 @@ These had no year-end or holiday deal on their own site when I checked on 7 Dece
 <details>
 <summary>Show the full list (100+ tools)</summary>
 
-- **Cold email:** Saleshandy, Instantly, lemlist, Mailshake, Klenty, QuickMail, Snov.io, Apollo, SmartReach, GMass, Hunter, Manyreach, Outreach, Salesloft, Emelia
+- **Cold email:** [Saleshandy](https://www.saleshandy.com/?via=senderops), Instantly, lemlist, Mailshake, Klenty, QuickMail, Snov.io, Apollo, SmartReach, GMass, Hunter, Manyreach, Outreach, Salesloft, Emelia
 - **Warmup and deliverability:** TrulyInbox, Warmup Inbox, lemwarm, GlockApps, EasyDMARC, dmarcian, Folderly, Allegrow, Mailivery
 - **Email infrastructure:** Mailforge, Infraforge, Maildoso, Zapmail, Premium Inboxes, Inboxkit
 - **Email verification:** ZeroBounce, MillionVerifier, Bouncer, DeBounce, Emailable, Reoon, Clearout
@@ -103,6 +103,6 @@ Deals have to be visible on the vendor's own website to be listed. Expired deals
 
 ---
 
-Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored, and none of these links are affiliate links.
+Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored. The Saleshandy link is an affiliate link; every other link is a plain link to the vendor.
 
 Maintained by [senderops](https://github.com/senderops). Also see [awesome-cold-email-deliverability](https://github.com/senderops/awesome-cold-email-deliverability).
