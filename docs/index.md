@@ -10,7 +10,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 **Every deal here was checked on the vendor's own website**: I loaded each pricing page in a real browser and confirmed the banner, header bar or popup is actually visible, or read the vendor's official, dated terms page. No coupon-site codes, and nothing carried over from last year's sales. If a vendor doesn't show it, it isn't here.
 
-**Last checked: 7 December 2026.** Most vendors haven't announced Christmas deals yet, so expect more to be added over the next few weeks.
+**Last checked: 7 December 2026. New Christmas and year-end deals added 17 December 2026.** More vendors usually announce theirs in the last two weeks of December, so expect more additions.
 
 ⭐ Star the repo to come back to it before you renew anything this month.
 
@@ -26,7 +26,9 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 - [Email warmup and deliverability](#email-warmup-and-deliverability)
 - [Email marketing and newsletters](#email-marketing-and-newsletters)
 - [Email verification](#email-verification)
+- [Email signatures and e-signature](#email-signatures-and-e-signature)
 - [Sales data and prospecting](#sales-data-and-prospecting)
+- [LinkedIn outreach](#linkedin-outreach)
 - [Calling](#calling)
 - [Checked, no deal right now](#checked-no-deal-right-now)
 - [Add a deal](#add-a-deal)
@@ -36,7 +38,8 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
 | 🎄 | [Woodpecker](https://woodpecker.co/pricing/) | Cold email and LinkedIn outreach | **40% OFF annual plans** (Year-End Offer), no code. Shown on the Email and Multichannel plans | No end date shown |
-| 🎄 | [Reply.io](https://reply.io/agency-pricing/) | Multichannel outreach for agencies | **Agency plan "New Year offer"**: $499/month instead of $857 (save 42%), no code | No end date shown |
+| 🎄 | [Reply.io](https://reply.io/pricing/) | Multichannel sales outreach | **Christmas gift: 30% OFF annual plans** with code **MERRY30** (locks in 30% for the first year, new customers only). Also **20% OFF Jason AI SDR** with code **MERRY20** when you book a demo | No end date shown |
+| 🎄 | [Reply.io Agency](https://reply.io/agency-pricing/) | Multichannel outreach for agencies | **Agency plan "New Year offer"**: $499/month instead of $857 (save 42%), no code | No end date shown |
 | 🔥 | [Salesforge](https://www.salesforge.ai/pricing) | Cold email with AI agents | **39% OFF annual plans** with code **BFCM26** (Human Path plans) | No end date shown |
 | 🎁 | [Smartlead](https://www.smartlead.ai/pricing) | Cold email at scale with inbox rotation | **50% OFF your first month** on any plan | No end date shown |
 
@@ -56,7 +59,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | 🎄 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) | Email marketing | **20% OFF the Essentials annual plan**, new customers, no code | Jan 3, 2027 |
 | 🔥 | [MailerLite](https://www.mailerlite.com/black-friday-deal) | Email marketing and newsletters | **26% OFF annual plans** with code **LITEFRIDAY26** (first year; also works when upgrading an annual plan) | Dec 18, 2026 |
 | 🔥 | [Constant Contact](https://community.constantcontact.com/getting-started-with-your-partnership/post/exclusive-community-early-access-help-your-prospects-grow-with-50-off-4NM8vzI1SXKO2W6) | Email marketing for small businesses | **50% OFF the first 3 months** with code **THREE50PTNR** (published on Constant Contact's partner community) | Dec 19, 2026 |
-| 🔥 | [Mailzzy](https://mailzzy.com/emails-savings-sale/) | Email marketing | **70% OFF the first year** on annual plans, or **60% OFF the first 3 months** on monthly, applied automatically | Dec 14, 2026 |
+| 🎄 | [Mailzzy](https://mailzzy.com/emails-savings-sale/) | Email marketing | **Year-End Sale: 60% OFF the first year** on annual plans, or **50% OFF the first 3 months** on monthly, applied automatically | Dec 31, 2026 |
 | 🔥 | [MailBluster](https://mailbluster.com/offer) | Email marketing using your own SMTP or Amazon SES | **Up to 90% OFF**: Pro $60 → $6/year and Executive $120 → $12/year with **MBBFCM26**; Managed 30% off with **BFCMSMTP26**. For Starter and Legacy users | No end date shown |
 
 ## Email verification
@@ -65,16 +68,30 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 |--|------|------------|------|------|
 | 🔥 | [ProWebLook](https://proweblook.com/black-friday) | Email, phone and WhatsApp verification APIs | **30% OFF credit packs and monthly plans** with code **BFCM2026**, stacks with the 20% annual discount | Dec 16, 2026 |
 
+## Email signatures and e-signature
+
+| | Tool | What it is | Deal | Ends |
+|--|------|------------|------|------|
+| 🎄 | [Exclaimer](https://exclaimer.com/pricing/) | Email signature management for teams | **Year-end offer: 2 months FREE** with an annual contract | No end date shown |
+| 🎄 | [Inkfree](https://inkfree.app/signature-savings-sale/) | E-signatures for contracts and documents | **Year-End Sale: 60% OFF the first year** on annual plans, or **50% OFF the first 3 months** on monthly, applied automatically | Dec 31, 2026 |
+
 ## Sales data and prospecting
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
 | 🎄 | [Kendo](https://kendo.ai/) | AI sales platform and B2B data | **Holiday special: free done-for-you setup** for 10+ seats ($2,000 off) | No end date shown |
 
+## LinkedIn outreach
+
+| | Tool | What it is | Deal | Ends |
+|--|------|------------|------|------|
+| 🎄 | [Botdog](https://www.botdog.co/pricing) | LinkedIn outreach automation | **Holiday Sale, lifetime discount: 50% OFF for life** on 12-month plans (25% on 3-month, 10% on monthly) | No end date shown |
+
 ## Calling
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
+| 🎄 | [KrispCall](https://krispcall.com/pricing/) | Cloud phone system for sales and support | **Christmas & New Year: 32% OFF annual plans**, plus 15% OFF monthly plans (claim through the popup on the pricing page) | Around Jan 5, 2027 (countdown on the page) |
 | 🎄 | [Aircall](https://aircall.io/new-year-offer/) | Cloud phone system for sales and support | **New Year offer**: new customers get **2 months off any annual plan**, or 3 months off plus engineer support with a 10,000-minute AI Voice Agents bundle | Dec 31, 2026 |
 
 ## Checked, no deal right now
