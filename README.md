@@ -38,6 +38,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
+| 🎄 | [TrulyInbox](https://trulyinbox.com/?ref=senderops) | Email warmup and deliverability | **33% OFF yearly plans** (Year-End Sale): pay for 8 months, get 4 free. First year only, new customers only, first 50 customers, no code | Jan 10, 2027 (11:59 PM PST) |
 | 🔥 | [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) | Email warmup and deliverability | **Up to 50% OFF annual plans**, Cyber Monday deal extended | Around Dec 11 (countdown on the page) |
 | 🎁 | [MailReach](https://www.mailreach.co/pricing) | Email warmup and spam testing | **20% OFF the first 30 days** of warming up your first mailbox | No end date shown |
 
@@ -78,7 +79,7 @@ These had no year-end or holiday deal on their own site when I checked on 7 Dece
 <summary>Show the full list (100+ tools)</summary>
 
 - **Cold email:** [Saleshandy](https://www.saleshandy.com/?via=senderops), Instantly, lemlist, Mailshake, Klenty, QuickMail, Snov.io, Apollo, SmartReach, GMass, Hunter, Manyreach, Outreach, Salesloft, Emelia
-- **Warmup and deliverability:** TrulyInbox, Warmup Inbox, lemwarm, GlockApps, EasyDMARC, dmarcian, Folderly, Allegrow, Mailivery
+- **Warmup and deliverability:** Warmup Inbox, lemwarm, GlockApps, EasyDMARC, dmarcian, Folderly, Allegrow, Mailivery
 - **Email infrastructure:** Mailforge, Infraforge, Maildoso, Zapmail, Premium Inboxes, Inboxkit
 - **Email verification:** ZeroBounce, MillionVerifier, Bouncer, DeBounce, Emailable, Reoon, Clearout
 - **Email marketing:** Mailchimp, Brevo, Kit, ActiveCampaign, GetResponse, Moosend, Omnisend, beehiiv, Sender, EmailOctopus, AWeber, Benchmark Email, SendPulse, Drip, Systeme.io, Encharge, Loops, Bento, Plunk, Acumbamail, Mailmodo, Stripo, Beefree, Unlayer
@@ -103,6 +104,6 @@ Deals have to be visible on the vendor's own website to be listed. Expired deals
 
 ---
 
-Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored. The Saleshandy and Warmy links are affiliate links; every other link is a plain link to the vendor.
+Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored. The TrulyInbox, Saleshandy and Warmy links are affiliate links; every other link is a plain link to the vendor.
 
 Maintained by [senderops](https://github.com/senderops). Also see [awesome-cold-email-deliverability](https://github.com/senderops/awesome-cold-email-deliverability).
