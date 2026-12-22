@@ -4,7 +4,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 **Every deal here was checked on the vendor's own website**: I loaded each pricing page in a real browser and confirmed the banner, header bar or popup is actually visible, or read the vendor's official, dated terms page. No coupon-site codes, and nothing carried over from last year's sales. If a vendor doesn't show it, it isn't here.
 
-**Last checked: 7 December 2026. New Christmas and year-end deals added 17 December 2026.** More vendors usually announce theirs in the last two weeks of December, so expect more additions.
+**Last checked: 22 December 2026** (every pricing page checked again). First published 7 December, new Christmas and year-end deals added 17 December. Deals that have ended stay on the list, marked ⌛, so you can see what ran.
 
 ⭐ Star the repo to come back to it before you renew anything this month.
 
@@ -13,6 +13,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | 🎄 | Christmas, New Year or year-end offer |
 | 🔥 | Black Friday / Cyber Monday deal that is still running in December |
 | 🎁 | Other limited-time offer running right now |
+| ⌛ | Ended, kept for reference |
 
 ## Contents
 
@@ -32,7 +33,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
 | 🎄 | [Woodpecker](https://woodpecker.co/pricing/) | Cold email and LinkedIn outreach | **40% OFF annual plans** (Year-End Offer), no code. Shown on the Email and Multichannel plans | No end date shown |
-| 🎄 | [Reply.io](https://reply.io/pricing/) | Multichannel sales outreach | **Christmas gift: 30% OFF annual plans** with code **MERRY30** (locks in 30% for the first year, new customers only). Also **20% OFF Jason AI SDR** with code **MERRY20** when you book a demo | No end date shown |
+| 🎄 | [Reply.io](https://reply.io/pricing/) | Multichannel sales outreach | **Christmas gift: 30% OFF annual plans** with code **MERRY30** (locks in 30% for the first year, new customers only). Also **20% OFF Jason AI SDR** with code **MERRY20** when you book a demo | Around Dec 26, 2026 (countdown on the page) |
 | 🎄 | [Reply.io Agency](https://reply.io/agency-pricing/) | Multichannel outreach for agencies | **Agency plan "New Year offer"**: $499/month instead of $857 (save 42%), no code | No end date shown |
 | 🔥 | [Salesforge](https://www.salesforge.ai/pricing) | Cold email with AI agents | **39% OFF annual plans** with code **BFCM26** (Human Path plans) | No end date shown |
 | 🎁 | [Smartlead](https://www.smartlead.ai/pricing) | Cold email at scale with inbox rotation | **50% OFF your first month** on any plan | No end date shown |
@@ -42,7 +43,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
 | 🎄 | [TrulyInbox](https://trulyinbox.com/?ref=senderops) | Email warmup and deliverability | **33% OFF yearly plans** (Year-End Sale): pay for 8 months, get 4 free. First year only, new customers only, first 50 customers, no code | Jan 10, 2027 (11:59 PM PST) |
-| 🔥 | [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) | Email warmup and deliverability | **Up to 50% OFF annual plans**, Cyber Monday deal extended | Around Dec 11 (countdown on the page) |
+| ⌛ | [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) | Email warmup and deliverability | **Up to 50% OFF annual plans**, Cyber Monday deal extended | Ended around Dec 11, 2026 |
 | 🎁 | [MailReach](https://www.mailreach.co/pricing) | Email warmup and spam testing | **20% OFF the first 30 days** of warming up your first mailbox | No end date shown |
 
 ## Email marketing and newsletters
@@ -51,8 +52,8 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 |--|------|------------|------|------|
 | 🎄 | [Klaviyo](https://www.klaviyo.com/pricing) | Email and SMS marketing for ecommerce | **First month for $1** on a Marketing plan, up to 5,000 active profiles. Monthly, self-serve, USD, new paid customers | Dec 31, 2026 |
 | 🎄 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) | Email marketing | **20% OFF the Essentials annual plan**, new customers, no code | Jan 3, 2027 |
-| 🔥 | [MailerLite](https://www.mailerlite.com/black-friday-deal) | Email marketing and newsletters | **26% OFF annual plans** with code **LITEFRIDAY26** (first year; also works when upgrading an annual plan) | Dec 18, 2026 |
-| 🔥 | [Constant Contact](https://community.constantcontact.com/getting-started-with-your-partnership/post/exclusive-community-early-access-help-your-prospects-grow-with-50-off-4NM8vzI1SXKO2W6) | Email marketing for small businesses | **50% OFF the first 3 months** with code **THREE50PTNR** (published on Constant Contact's partner community) | Dec 19, 2026 |
+| ⌛ | [MailerLite](https://www.mailerlite.com/black-friday-deal) | Email marketing and newsletters | **26% OFF annual plans** with code **LITEFRIDAY26** (first year; also works when upgrading an annual plan) | Ended Dec 18, 2026 |
+| ⌛ | [Constant Contact](https://community.constantcontact.com/getting-started-with-your-partnership/post/exclusive-community-early-access-help-your-prospects-grow-with-50-off-4NM8vzI1SXKO2W6) | Email marketing for small businesses | **50% OFF the first 3 months** with code **THREE50PTNR** (published on Constant Contact's partner community) | Ended Dec 19, 2026 |
 | 🎄 | [Mailzzy](https://mailzzy.com/emails-savings-sale/) | Email marketing | **Year-End Sale: 60% OFF the first year** on annual plans, or **50% OFF the first 3 months** on monthly, applied automatically | Dec 31, 2026 |
 | 🔥 | [MailBluster](https://mailbluster.com/offer) | Email marketing using your own SMTP or Amazon SES | **Up to 90% OFF**: Pro $60 → $6/year and Executive $120 → $12/year with **MBBFCM26**; Managed 30% off with **BFCMSMTP26**. For Starter and Legacy users | No end date shown |
 
@@ -60,7 +61,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
-| 🔥 | [ProWebLook](https://proweblook.com/black-friday) | Email, phone and WhatsApp verification APIs | **30% OFF credit packs and monthly plans** with code **BFCM2026**, stacks with the 20% annual discount | Dec 16, 2026 |
+| ⌛ | [ProWebLook](https://proweblook.com/black-friday) | Email, phone and WhatsApp verification APIs | **30% OFF credit packs and monthly plans** with code **BFCM2026**, stacks with the 20% annual discount | Ended Dec 16, 2026 |
 
 ## Email signatures and e-signature
 
@@ -90,7 +91,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 ## Checked, no deal right now
 
-These had no year-end or holiday deal on their own site when I checked on 7 December 2026. Some ran Black Friday deals that have now ended. I'll add them if they launch one.
+These had no year-end or holiday deal on their own site when I last checked on 22 December 2026. Some ran Black Friday deals that have now ended. I'll add them if they launch one.
 
 <details>
 <summary>Show the full list (100+ tools)</summary>
@@ -117,7 +118,7 @@ Running a year-end, Christmas or New Year deal on an email, sales or outbound to
 - the deal, code and end date
 - a link to where the deal appears on your own site
 
-Deals have to be visible on the vendor's own website to be listed. Expired deals get removed.
+Deals have to be visible on the vendor's own website to be listed. Ended deals are marked ⌛.
 
 ---
 
