@@ -4,7 +4,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 **Every deal here was checked on the vendor's own website**: I loaded each pricing page in a real browser and confirmed the banner, header bar or popup is actually visible, or read the vendor's official, dated terms page. No coupon-site codes, and nothing carried over from last year's sales. If a vendor doesn't show it, it isn't here.
 
-**Last checked: 22 December 2026** (every pricing page checked again). First published 7 December, new Christmas and year-end deals added 17 December. Deals that have ended stay on the list, marked ⌛, so you can see what ran.
+**Last checked: 31 December 2026** (every pricing page checked again). First published 7 December, Christmas and year-end deals added 17 December, New Year deals added 31 December. Deals that have ended stay on the list, marked ⌛, so you can see what ran.
 
 ⭐ Star the repo to come back to it before you renew anything this month.
 
@@ -19,6 +19,7 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 - [Cold email and sales engagement](#cold-email-and-sales-engagement)
 - [Email warmup and deliverability](#email-warmup-and-deliverability)
+- [Email infrastructure](#email-infrastructure)
 - [Email marketing and newsletters](#email-marketing-and-newsletters)
 - [Email verification](#email-verification)
 - [Email signatures and e-signature](#email-signatures-and-e-signature)
@@ -32,8 +33,9 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
+| 🎄 | [Saleshandy](https://www.saleshandy.com/?via=senderops) | Cold email outreach with built-in B2B lead finder | **Christmas offer: up to 40% OFF annual plans** with code **EOY26** | Dec 31, 2026 |
 | 🎄 | [Woodpecker](https://woodpecker.co/pricing/) | Cold email and LinkedIn outreach | **40% OFF annual plans** (Year-End Offer), no code. Shown on the Email and Multichannel plans | No end date shown |
-| 🎄 | [Reply.io](https://reply.io/pricing/) | Multichannel sales outreach | **Christmas gift: 30% OFF annual plans** with code **MERRY30** (locks in 30% for the first year, new customers only). Also **20% OFF Jason AI SDR** with code **MERRY20** when you book a demo | Around Dec 26, 2026 (countdown on the page) |
+| ⌛ | [Reply.io](https://reply.io/pricing/) | Multichannel sales outreach | **Christmas gift: 30% OFF annual plans** with code **MERRY30** (locks in 30% for the first year, new customers only). Also **20% OFF Jason AI SDR** with code **MERRY20** when you book a demo | Ended around Dec 26, 2026 |
 | 🎄 | [Reply.io Agency](https://reply.io/agency-pricing/) | Multichannel outreach for agencies | **Agency plan "New Year offer"**: $499/month instead of $857 (save 42%), no code | No end date shown |
 | 🔥 | [Salesforge](https://www.salesforge.ai/pricing) | Cold email with AI agents | **39% OFF annual plans** with code **BFCM26** (Human Path plans) | No end date shown |
 | 🎁 | [Smartlead](https://www.smartlead.ai/pricing) | Cold email at scale with inbox rotation | **50% OFF your first month** on any plan | No end date shown |
@@ -44,7 +46,13 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 |--|------|------------|------|------|
 | 🎄 | [TrulyInbox](https://trulyinbox.com/?ref=senderops) | Email warmup and deliverability | **33% OFF yearly plans** (Year-End Sale): pay for 8 months, get 4 free. First year only, new customers only, first 50 customers, no code | Jan 10, 2027 (11:59 PM PST) |
 | ⌛ | [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) | Email warmup and deliverability | **Up to 50% OFF annual plans**, Cyber Monday deal extended | Ended around Dec 11, 2026 |
-| 🎁 | [MailReach](https://www.mailreach.co/pricing) | Email warmup and spam testing | **20% OFF the first 30 days** of warming up your first mailbox | No end date shown |
+| 🎁 | [MailReach](https://www.mailreach.co/pricing) | Email warmup and spam testing | **Winter Sale: 20% OFF the first 30 days** of warming up your first mailbox | No end date shown |
+
+## Email infrastructure
+
+| | Tool | What it is | Deal | Ends |
+|--|------|------------|------|------|
+| 🎄 | [Zapmail](https://zapmail.ai/pricing) | Google and Microsoft mailboxes for cold email | **New Year Sale: flat 30% cashback** to your Zapmail wallet on any purchase | Around Jan 4, 2027 (countdown on the page) |
 
 ## Email marketing and newsletters
 
@@ -74,7 +82,9 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
-| 🎄 | [Kendo](https://kendo.ai/) | AI sales platform and B2B data | **Holiday special: free done-for-you setup** for 10+ seats ($2,000 off) | No end date shown |
+| 🎄 | [Skrapp](https://skrapp.io/pricing) | Email finder and B2B data | **New Year: 30% OFF the first year** on yearly plans, or **20% OFF the first 3 months** on monthly | Jan 7, 2027 |
+| 🎄 | [UpLead](https://www.uplead.com/pricing/) | B2B contact data | **Year-end sale: 30% OFF annual plans**, claimed by messaging them in the site chat ("DM to claim") | No end date shown |
+| ⌛ | [Kendo](https://kendo.ai/) | AI sales platform and B2B data | **Holiday special: free done-for-you setup** for 10+ seats ($2,000 off) | Ended (gone from the site by Dec 31) |
 
 ## LinkedIn outreach
 
@@ -86,24 +96,24 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
-| 🎄 | [KrispCall](https://krispcall.com/pricing/) | Cloud phone system for sales and support | **Christmas & New Year: 32% OFF annual plans**, plus 15% OFF monthly plans (claim through the popup on the pricing page) | Around Jan 5, 2027 (countdown on the page) |
+| 🎄 | [KrispCall](https://krispcall.com/pricing/) | Cloud phone system for sales and support | **Christmas & New Year: 32% OFF annual plans**, plus 15% OFF monthly plans (claim through the popup on the pricing page) | Around Jan 6, 2027 (countdown on the page) |
 | 🎄 | [Aircall](https://aircall.io/new-year-offer/) | Cloud phone system for sales and support | **New Year offer**: new customers get **2 months off any annual plan**, or 3 months off plus engineer support with a 10,000-minute AI Voice Agents bundle | Dec 31, 2026 |
 
 ## Checked, no deal right now
 
-These had no year-end or holiday deal on their own site when I last checked on 22 December 2026. Some ran Black Friday deals that have now ended. I'll add them if they launch one.
+These had no year-end or holiday deal on their own site when I last checked on 31 December 2026. Some ran Black Friday deals that have now ended. I'll add them if they launch one.
 
 <details>
 <summary>Show the full list (100+ tools)</summary>
 
-- **Cold email:** [Saleshandy](https://www.saleshandy.com/?via=senderops), Instantly, lemlist, Mailshake, Klenty, QuickMail, Snov.io, Apollo, SmartReach, GMass, Hunter, Manyreach, Outreach, Salesloft, Emelia
+- **Cold email:** Instantly, lemlist, Mailshake, Klenty, QuickMail, Snov.io, Apollo, SmartReach, GMass, Hunter, Manyreach, Outreach, Salesloft, Emelia
 - **Warmup and deliverability:** Warmup Inbox, lemwarm, GlockApps, EasyDMARC, dmarcian, Folderly, Allegrow, Mailivery
-- **Email infrastructure:** Mailforge, Infraforge, Maildoso, Zapmail, Premium Inboxes, Inboxkit
+- **Email infrastructure:** Mailforge, Infraforge, Maildoso, Premium Inboxes, Inboxkit
 - **Email verification:** ZeroBounce, MillionVerifier, Bouncer, DeBounce, Emailable, Reoon, Clearout
 - **Email marketing:** Mailchimp, Brevo, Kit, ActiveCampaign, GetResponse, Moosend, Omnisend, beehiiv, Sender, EmailOctopus, AWeber, Benchmark Email, SendPulse, Drip, Systeme.io, Encharge, Loops, Bento, Plunk, Acumbamail, Mailmodo, Stripo, Beefree, Unlayer
 - **Sending APIs:** Mailjet, Postmark, SendGrid, Mailgun, Resend, SMTP2GO, Elastic Email, MailerSend, Mailtrap, Mailazy
 - **Inbox and signatures:** WiseStamp, Newoldstamp, MySignature, Superhuman, Spark, SaneBox, Shortwave, Mailbutler, Mailtrack, Leave Me Alone
-- **Sales data:** Lusha, Kaspr, Seamless.AI, Findymail, Prospeo, Clay, Wiza, ContactOut, Dropcontact, UpLead, Skrapp
+- **Sales data:** Lusha, Kaspr, Seamless.AI, Findymail, Prospeo, Clay, Wiza, ContactOut, Dropcontact
 - **LinkedIn outreach:** SalesRobot, HeyReach, Expandi, Waalaxy, Dripify, La Growth Machine, Aimfox, PhantomBuster
 - **CRM:** Close, Pipedrive, HubSpot, folk, Attio, Copper
 - **Calling and meetings:** JustCall, Orum, Calendly, SavvyCal, Vidyard, tl;dv, Fathom, Dialpad
