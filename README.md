@@ -34,11 +34,11 @@ Year-end deals on email marketing, cold email, deliverability, sales and outboun
 | | Tool | What it is | Deal | Ends |
 |--|------|------------|------|------|
 | 🎄 | [Saleshandy](https://www.saleshandy.com/?via=senderops) | Cold email outreach with built-in B2B lead finder | **Christmas offer: up to 40% OFF annual plans** with code **EOY26** | Dec 31, 2026 |
-| 🎄 | [Woodpecker](https://woodpecker.co/pricing/) | Cold email and LinkedIn outreach | **40% OFF annual plans** (Year-End Offer), no code. Shown on the Email and Multichannel plans | No end date shown |
+| 🎄 | [Woodpecker](https://woodpecker.co/?red=sender16d677) | Cold email and LinkedIn outreach | **40% OFF annual plans** (Year-End Offer), no code. Shown on the Email and Multichannel plans | No end date shown |
 | ⌛ | [Reply.io](https://reply.io/pricing/) | Multichannel sales outreach | **Christmas gift: 30% OFF annual plans** with code **MERRY30** (locks in 30% for the first year, new customers only). Also **20% OFF Jason AI SDR** with code **MERRY20** when you book a demo | Ended around Dec 26, 2026 |
 | 🎄 | [Reply.io Agency](https://reply.io/agency-pricing/) | Multichannel outreach for agencies | **Agency plan "New Year offer"**: $499/month instead of $857 (save 42%), no code | No end date shown |
-| 🔥 | [Salesforge](https://www.salesforge.ai/pricing) | Cold email with AI agents | **39% OFF annual plans** with code **BFCM26** (Human Path plans) | No end date shown |
-| 🎁 | [Smartlead](https://www.smartlead.ai/pricing) | Cold email at scale with inbox rotation | **50% OFF your first month** on any plan | No end date shown |
+| 🔥 | [Salesforge](https://salesforge.ai/?via=senderops) | Cold email with AI agents | **39% OFF annual plans** with code **BFCM26** (Human Path plans) | No end date shown |
+| 🎁 | [Smartlead](https://smartlead.ai/?via=senderops) | Cold email at scale with inbox rotation | **50% OFF your first month** on any plan | No end date shown |
 
 ## Email warmup and deliverability
 
@@ -107,9 +107,9 @@ These had no year-end or holiday deal on their own site when I last checked on 3
 <summary>Show the full list (100+ tools)</summary>
 
 - **Cold email:** Instantly, lemlist, Mailshake, Klenty, QuickMail, Snov.io, Apollo, SmartReach, GMass, Hunter, Manyreach, Outreach, Salesloft, Emelia
-- **Warmup and deliverability:** Warmup Inbox, lemwarm, GlockApps, EasyDMARC, dmarcian, Folderly, Allegrow, Mailivery
-- **Email infrastructure:** Mailforge, Infraforge, Maildoso, Premium Inboxes, Inboxkit
-- **Email verification:** ZeroBounce, MillionVerifier, Bouncer, DeBounce, Emailable, Reoon, Clearout
+- **Warmup and deliverability:** Warmup Inbox, lemwarm, [GlockApps](https://glockapps.com?fpr=saurav-e7d6bd), EasyDMARC, dmarcian, Folderly, Allegrow, Mailivery
+- **Email infrastructure:** [Mailforge](https://mailforge.ai/?via=senderops), [Infraforge](https://infraforge.ai/?via=senderops), Maildoso, Premium Inboxes, Inboxkit
+- **Email verification:** ZeroBounce, MillionVerifier, [Bouncer](https://withlove.usebouncer.com/w3jcpqskxh2w), DeBounce, Emailable, Reoon, Clearout
 - **Email marketing:** Mailchimp, Brevo, Kit, ActiveCampaign, GetResponse, Moosend, Omnisend, beehiiv, Sender, EmailOctopus, AWeber, Benchmark Email, SendPulse, Drip, Systeme.io, Encharge, Loops, Bento, Plunk, Acumbamail, Mailmodo, Stripo, Beefree, Unlayer
 - **Sending APIs:** Mailjet, Postmark, SendGrid, Mailgun, Resend, SMTP2GO, Elastic Email, MailerSend, Mailtrap, Mailazy
 - **Inbox and signatures:** WiseStamp, Newoldstamp, MySignature, Superhuman, Spark, SaneBox, Shortwave, Mailbutler, Mailtrack, Leave Me Alone
@@ -132,6 +132,6 @@ Deals have to be visible on the vendor's own website to be listed. Ended deals a
 
 ---
 
-Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored. The TrulyInbox, Saleshandy and Warmy links are affiliate links; every other link is a plain link to the vendor.
+Prices and terms change. Always confirm on the vendor's site before you pay. Nothing here is sponsored. The TrulyInbox, Saleshandy, Warmy, Smartlead, Salesforge, Mailforge, Infraforge, Woodpecker, GlockApps and Bouncer links are affiliate links; every other link is a plain link to the vendor.
 
 Maintained by [senderops](https://github.com/senderops). Also see [awesome-cold-email-deliverability](https://github.com/senderops/awesome-cold-email-deliverability).
